@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Lightscale-AI/run-mcp",
   "title": "Lightscale AI Run",
-  "version": "1.0.0",
-  "description": "Security review (~750 rules), verified sandbox fixing, and Swiss hosting for AI-built apps.",
+  "version": "1.0.1",
+  "description": "Security check (~750 rules) for AI-built apps, optional fixes/rebuild, plus secure app building.",
   "websiteUrl": "https://lightscale.run/",
   "repository": {
     "url": "https://github.com/Lightscale-AI/run-mcp",
