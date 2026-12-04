@@ -2,13 +2,6 @@ name: Publish to MCP Registry
 
 on:
   workflow_dispatch:
-    inputs:
-      manifest:
-        description: Manifest to publish
-        type: choice
-        options:
-          - server.json
-          - builder/server.json
   push:
     tags:
       - 'v*'
@@ -31,13 +24,15 @@ jobs:
       - name: Login to MCP Registry via GitHub OIDC
         run: ./mcp-publisher login github-oidc
 
-      - name: Publish to MCP Registry
-        env:
-          MANIFEST: ${{ inputs.manifest }}
+      - name: Publish new versions to MCP Registry
         run: |
-          if [ -n "$MANIFEST" ]; then
-            ./mcp-publisher publish "$MANIFEST"
-          else
-            ./mcp-publisher publish server.json
-            ./mcp-publisher publish builder/server.json
-          fi
+          for manifest in server.json builder/server.json; do
+            name=$(jq -r .name "$manifest")
+            version=$(jq -r .version "$manifest")
+            status=$(curl -s -o /dev/null -w '%{http_code}' "https://registry.modelcontextprotocol.io/v0/servers/$(jq -rn --arg name "$name" '$name|@uri')/versions/$version")
+            case "$status" in
+              200) echo "$name@$version is already published" ;;
+              404) ./mcp-publisher publish "$manifest" ;;
+              *) echo "Registry lookup for $name@$version returned $status"; exit 1 ;;
+            esac
+          done
