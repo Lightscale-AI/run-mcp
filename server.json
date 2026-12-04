@@ -1,0 +1,18 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/draft/2025-09-29/server-registry.json",
+  "name": "io.github.lightscale-ai/run-mcp",
+  "title": "Lightscale AI Run",
+  "version": "1.0.0",
+  "description": "End-to-end security review (~750 rules), verified sandbox fixing, and Swiss production hosting for AI-built apps. Use standalone review or the full pipeline from Claude Code, Codex, OpenCode, or Cursor.",
+  "websiteUrl": "https://lightscale.run/",
+  "repository": {
+    "url": "https://github.com/Lightscale-AI/run-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "transport": "streamable-http",
+      "url": "https://studio.lightscale.run/agent"
+    }
+  ]
+}
