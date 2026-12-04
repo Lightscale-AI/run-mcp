@@ -2,6 +2,13 @@ name: Publish to MCP Registry
 
 on:
   workflow_dispatch:
+    inputs:
+      manifest:
+        description: Manifest to publish
+        type: choice
+        options:
+          - server.json
+          - builder/server.json
   push:
     tags:
       - 'v*'
@@ -25,4 +32,12 @@ jobs:
         run: ./mcp-publisher login github-oidc
 
       - name: Publish to MCP Registry
-        run: ./mcp-publisher publish
+        env:
+          MANIFEST: ${{ inputs.manifest }}
+        run: |
+          if [ -n "$MANIFEST" ]; then
+            ./mcp-publisher publish "$MANIFEST"
+          else
+            ./mcp-publisher publish server.json
+            ./mcp-publisher publish builder/server.json
+          fi
