@@ -3,7 +3,7 @@
   "name": "io.github.lightscale-ai/run-mcp",
   "title": "Lightscale AI Run",
   "version": "1.0.0",
-  "description": "End-to-end security review (~750 rules), verified sandbox fixing, and Swiss production hosting for AI-built apps. Use standalone review or the full pipeline from Claude Code, Codex, OpenCode, or Cursor.",
+  "description": "Security review (~750 rules), verified sandbox fixing, and Swiss hosting for AI-built apps.",
   "websiteUrl": "https://lightscale.run/",
   "repository": {
     "url": "https://github.com/Lightscale-AI/run-mcp",
