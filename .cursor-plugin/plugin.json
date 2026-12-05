@@ -1,0 +1,25 @@
+{
+  "name": "lightscale-ai",
+  "displayName": "Lightscale AI",
+  "version": "1.0.1",
+  "description": "Security review (~750 rules) for AI-built apps with optional verified sandbox fixes or compiler-checked rebuild on Lightscale AI, plus creating new secure apps.",
+  "author": {
+    "name": "Lightscale AI Inc.",
+    "email": "contact@lightscale.ai"
+  },
+  "homepage": "https://lightscale.run/",
+  "repository": "https://github.com/Lightscale-AI/run-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "security",
+    "security-review",
+    "code-review",
+    "vibe-coding",
+    "owasp",
+    "app-builder",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

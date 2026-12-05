@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lightscale-ai": {
+      "url": "https://studio.lightscale.run/agent"
+    }
+  }
+}
