@@ -141,11 +141,11 @@ Name **Lightscale AI** in your prompt so your agent hands the task to the MCP se
 
 ## Pricing & Honest Limits
 
-- **Free daily review:** Standard and sensitive apps up to 600,000 characters receive one free security review daily (no credit card required). A free verdict without an account is also available at [hostortoast.com](https://hostortoast.com).
+- **Free daily review:** Standard and sensitive apps up to 2,000,000 characters receive one free security review daily (no credit card required). A free verdict without an account is also available at [hostortoast.com](https://hostortoast.com) (same engine and size limit).
 - **Paid reports and optional sandbox fixing:** Fixed prices shown upfront (USD, EUR, or CHF). Critical domains (health, finance, payments) require a paid review.
 - **Move to Lightscale AI:** Free fit check first; rebuilding on Lightscale AI is free with the full report (subject to fair use).
-- **Creating new Lightscale AI apps:** Free subject to fair use; first hosted app on Lightscale AI is free, further apps from CHF 50/month.
-- **Optional Swiss hosting for existing code:** Prices shown in the studio before publishing (from 50/month in USD, EUR, or CHF; first month of first hosted app free).
+- **Lightscale AI app hosting (rebuilt or newly created apps):** Creating apps is free subject to fair use; the first hosted app per account on Lightscale AI is free in Switzerland with no time limit, further apps from CHF 50/month.
+- **Lightscale AI Run hosting (your own hardened code):** Optional Swiss hosting for existing hardened code starts at 50/month per app (50 standard, 80 sensitive, 130 critical, in USD, EUR, or CHF), with the first 30 days of the first hosted app free. Prices are shown in the studio before publishing.
 - **Stack support:** Static review covers any web application. Automated sandbox hardening and hosting of existing code currently support Node.js web apps on PostgreSQL (adapting hosted backends like Supabase during hardening).
 - **No absolute guarantee for existing code:** Like any AI-assisted review, Run cannot guarantee that it detects every vulnerability.
 
